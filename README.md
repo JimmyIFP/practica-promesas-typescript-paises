@@ -28,3 +28,7 @@ Estructura del proyecto (cambia el nombre del servicio por getPaisService)
 3. Manual con capturas de pantalla de la consola con cada uno de los ejercicios, en el fichero html defineuna etiqueta `<h1>Trabajando con promesas en Typescript + NombreAlumno</h1>`
 
 ## Desarrollo
+
+Registro en la consola:
+
+![console log](./registrolog.png)
